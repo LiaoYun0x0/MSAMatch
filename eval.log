@@ -1,0 +1,16 @@
+
+9, thresh=0.2, high_thresh=0.5, k=0, add_matches=0, mode=lr, steps=3, size=512
+weights/best.ckpt
+
+9, thresh=0.2, high_thresh=0.5, k=0, add_matches=0, mode=lr, steps=3, size=512
+weights/best.ckpt
+
+9, thresh=0.2, high_thresh=0.5, k=0, add_matches=0, mode=lr, steps=3, size=512
+weights/best.ckpt
+auc: [0.0084 0.1075 0.2315 0.4521 0.6672]                        ncms:787.972, rcms:0.42386653371840977, rmses:2.1914053083048484, sr:0.436
+
+9, thresh=0.2, high_thresh=0.5, k=0, add_matches=0, mode=lr, steps=3, size=512
+weights/best.ckpt
+
+9, thresh=0.2, high_thresh=0.5, k=0, add_matches=0, mode=lr, steps=3, size=512
+weights/best.ckpt

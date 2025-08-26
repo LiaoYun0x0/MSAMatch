@@ -1,0 +1,58 @@
+{
+    "train_img_resize": 512,
+    "batch_size": 4,
+    "seed": 66,
+    "init_lr": 0.000375,
+    "end_lr": 1e-07,
+    "epochs": 30,
+    "warming_up_epochs": 3,
+    "milestones": [
+        5,
+        9,
+        13,
+        17,
+        21
+    ],
+    "weight_decay": 0.01,
+    "restore_weight_path": "",
+    "use_epipolar": false,
+    "use_nll": true,
+    "thresh": 0.2,
+    "high_thresh": 0.5,
+    "model": {
+        "dim_conv_stem": 64,
+        "dims": [
+            128,
+            192,
+            256
+        ],
+        "depths": [
+            0,
+            1,
+            2
+        ],
+        "dropout": 0.1,
+        "d_spatial": 32,
+        "mbconv_expansion_rate": [
+            1,
+            1,
+            1,
+            2
+        ],
+        "attn_depth": 3,
+        "attn_name": "ProxyAttentionBlockV5",
+        "hybrid_method": "dwc",
+        "max_shape": [
+            1216,
+            1216
+        ],
+        "in_chans": 3,
+        "window_sizes": [
+            6,
+            3
+        ],
+        "decouple_coarse_fine": false,
+        "pe": "norm_pe",
+        "use_rope": true
+    }
+}
